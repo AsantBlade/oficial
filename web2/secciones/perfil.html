@@ -1,0 +1,32 @@
+<section>
+    <div class="perfil-wrap">
+
+        <div class="perfil-avatar" id="perfil-avatar">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="18" r="10" stroke="#38bdf8" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                <path d="M6 42c0-10 8-16 18-16s18 6 18 16"
+                    stroke="#38bdf8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <h2 id="perfil-bienvenida">Bienvenido</h2>
+        <p class="perfil-sub" id="perfil-rol"></p>
+
+        <div class="perfil-accesos">
+            <button class="acceso-btn" onclick="cargarSeccion('inicio')">
+                <span>🏠</span> Inicio
+            </button>
+            <button class="acceso-btn" onclick="cargarSeccion('capacitacion')">
+                <span>📋</span> Capacitación
+            </button>
+            <button class="acceso-btn" onclick="cargarSeccion('simulacion')">
+                <span>🖨</span> Simulación
+            </button>
+            <button class="acceso-btn" onclick="cargarSeccion('resultados')">
+                <span>📊</span> Resultados
+            </button>
+        </div>
+
+        <button class="btn-logout" onclick="cerrarSesion()">Cerrar sesión</button>
+    </div>
+</section>

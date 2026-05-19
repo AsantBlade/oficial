@@ -1,0 +1,29 @@
+<section>
+    <div class="login-wrap">
+
+        <div class="login-logo">
+            
+            </svg>
+        </div>
+
+        <h2>Acceso al sistema</h2>
+        <p class="login-sub">Ingresa tus credenciales para continuar</p>
+
+        <div class="login-box">
+            <div class="campo">
+                <label for="login-nombre">Usuario</label>
+                <input type="text" id="login-nombre" placeholder="Tu nombre"
+                    onkeypress="if(event.key==='Enter') iniciarSesion()">
+            </div>
+            <div class="campo">
+                <label for="login-pass">Contraseña</label>
+                <input type="password" id="login-pass" placeholder="••••••••"
+                    onkeypress="if(event.key==='Enter') iniciarSesion()">
+            </div>
+            <p id="login-error" class="login-error"></p>
+            <button class="btn-login" onclick="iniciarSesion()">Entrar</button>
+        </div>
+
+        <p class="login-hint">Usuarios demo: <strong>tecnico01</strong> / <strong>admin</strong></p>
+    </div>
+</section>

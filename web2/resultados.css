@@ -1,0 +1,120 @@
+/* RESULTADOS */
+.resultados-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.resultado-card {
+    background: #0d1525;
+    border: 1px solid #1e3a5f;
+    border-radius: 10px;
+    padding: 18px 20px;
+    transition: border-color 0.25s ease, transform 0.2s ease;
+}
+
+.resultado-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-1px);
+}
+
+.res-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.res-nombre {
+    font-family: 'Oxanium', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    letter-spacing: 0.03em;
+}
+
+.res-pct {
+    font-family: 'Oxanium', monospace;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+/* barra contenedor */
+.res-barra-wrap {
+    width: 100%;
+    height: 8px;
+    background: #111c30;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+/* barra relleno — animada por JS */
+.res-barra {
+    height: 100%;
+    width: 0%;
+    border-radius: 99px;
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.res-barra[data-estado="no-capacitar"] {
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+}
+
+.res-barra[data-estado="capacitar"] {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+/* etiqueta */
+.res-etiqueta {
+    font-family: 'Oxanium', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 99px;
+    display: inline-block;
+}
+
+.res-etiqueta.no-capacitar {
+    background: rgba(34, 197, 94, 0.1);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.res-etiqueta.capacitar {
+    background: rgba(245, 158, 11, 0.1);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+/* leyenda */
+.res-leyenda {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.leyenda-item {
+    font-size: 0.78rem;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Inter', sans-serif;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.no-capacitar { background: #4ade80; }
+.dot.capacitar    { background: #fbbf24; }
